@@ -1,0 +1,243 @@
+:root {
+  --bg: #f4f7f3;
+  --panel: #ffffff;
+  --text: #133020;
+  --accent: #2a8a55;
+  --accent-soft: #dff2e7;
+  --danger: #b84040;
+  --radius: 14px;
+  --shadow: 0 12px 28px rgba(20, 40, 20, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: radial-gradient(circle at top left, #f8fcf6, var(--bg));
+  color: var(--text);
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #1f6d43, #2a8a55);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+}
+
+.panel {
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.panel h2,
+.panel h3 {
+  margin-top: 0;
+}
+
+.alert {
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.alert.error {
+  background: #ffebeb;
+  color: var(--danger);
+}
+
+.alert.success {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.stats-grid,
+.grid-two,
+.contribution-grid,
+.points-grid,
+.achievements-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.stat-card,
+.metric-card {
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 8px;
+}
+
+.stat-card strong,
+.metric-card strong {
+  font-size: 1.4rem;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.grid-two {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.form,
+.search-row {
+  display: grid;
+  gap: 10px;
+}
+
+.search-row {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  align-items: center;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  border: 1px solid #c7d8c9;
+  border-radius: 10px;
+  padding: 9px 10px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 72px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+.achievements-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.achievement {
+  border: 1px solid #d7e6d9;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fefefe;
+}
+
+.achievement.unlocked {
+  border-color: #2a8a55;
+  background: #eef9f2;
+}
+
+.achievement.locked {
+  opacity: 0.75;
+}
+
+.point-card {
+  border: 1px solid #d7e6d9;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fcfefb;
+}
+
+.tags {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags span {
+  background: var(--accent-soft);
+  color: #17653a;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+}
+
+.checkboxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 6px;
+}
+
+.checkboxes label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.checkboxes input {
+  width: auto;
+}
+
+.compact-list,
+.leaderboard,
+.reports {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.compact-list li,
+.leaderboard li,
+.reports li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #e1ebe2;
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #fff;
+}
+
+.compact-list button {
+  width: auto;
+  background: #d35353;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 14px;
+  }
+
+  .hero {
+    padding: 16px;
+  }
+}
